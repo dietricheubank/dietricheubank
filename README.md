@@ -7,7 +7,7 @@ Director, Modern Work Services at St. Jude Children’s Research Hospital. Previ
 **Start here**
 
 - **[Case studies](https://dietricheubank.github.io/case-studies/)**: clinical PC modernization, moving enterprise voice to Teams, Linux as a managed end-user OS, and a local AI build.
-- **[Forge](https://dietricheubank.github.io/case-studies/forge.html)**: one 235-billion-parameter model running across two NVIDIA GX10 systems, operated like an appliance. Decisions, problem records and a tested health check are in [GX10Experiment](https://github.com/dietricheubank/GX10Experiment).
+- **[Forge](https://dietricheubank.github.io/case-studies/forge.html)**: one 235-billion-parameter model running across two ASUS GX10 (NVIDIA GB10) systems, run like an appliance. Decisions, problem records and a tested health check are in [GX10Experiment](https://github.com/dietricheubank/GX10Experiment).
 - **[IT Investment Optimizer](https://dietricheubank.github.io/demos/investment-optimizer/)**: pick the best set of projects within a budget and their dependencies, with [tested Python](https://github.com/dietricheubank/it-investment-optimizer) behind the demo.
 
 [Portfolio](https://dietricheubank.github.io/) · [LinkedIn](https://www.linkedin.com/in/dietrich-eubank-83043810/)
@@ -25,7 +25,7 @@ All public projects use fictional or synthetic data.
 
 | Project | What it shows | Links |
 |:---|:---|:---|
-| **Forge (GX10 Experiment)** | Two-node local AI inference, the decisions that made it reliable, and every failure written down | [Case study](https://dietricheubank.github.io/case-studies/forge.html) · [Repo](https://github.com/dietricheubank/GX10Experiment) |
+| **Forge (GX10 Experiment)** | Two-node local AI inference, the decisions behind it, and every failure written down | [Case study](https://dietricheubank.github.io/case-studies/forge.html) · [Repo](https://github.com/dietricheubank/GX10Experiment) |
 | **Modern Workplace Toolkit** | Endpoint lifecycle evidence checks, from request to secure retirement. Trace one decision from [policy code](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/policies.py) to its [tests](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/tests/test_policies.py). | [Repo](https://github.com/dietricheubank/modern-workplace-toolkit) |
 | **IT Investment Optimizer** | Exact portfolio selection within budgets and dependencies | [Demo](https://dietricheubank.github.io/demos/investment-optimizer/) · [Repo](https://github.com/dietricheubank/it-investment-optimizer) |
 | **Technology Scorecard** | KPIs that know whether higher is better, rolled up for executive reporting | [Demo](https://dietricheubank.github.io/demos/technology-scorecard/) · [Repo](https://github.com/dietricheubank/Technology-Scorecard) |
