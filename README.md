@@ -11,8 +11,6 @@ I direct Modern Work Services at St. Jude Children’s Research Hospital. My tea
 - **Voice services and Teams Calling.** Our telecom team manages enterprise calling, including the migration of staff phone numbers to Teams Phone. The work includes number assignment, call validation, and the handoff to support.
 - **Collaboration and audiovisual (AV) services.** A separate team supports the platforms and room technology people use to meet and work together. For a hybrid meeting, that means people in the room and online can hear each other, see shared content, and participate.
 
-Matt Helm leads both teams within Modern Work Services.
-
 ## Explore the engineering
 
 The public projects below use fictional scenarios. In the [Modern Workplace Toolkit](https://github.com/dietricheubank/modern-workplace-toolkit), you can trace one endpoint decision from [Python policy logic](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/policies.py) to [tests](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/tests/test_policies.py). A missing patch record and a recorded failure produce distinct results.
@@ -33,7 +31,7 @@ The public projects below use fictional scenarios. In the [Modern Workplace Tool
 | **Technology Scorecard** | Direction-aware KPI measures and documented, synthetic executive reporting examples | [Demo](https://dietricheubank.github.io/demos/technology-scorecard/) · [Repository](https://github.com/dietricheubank/Technology-Scorecard) |
 | **IT Investment Optimizer** | Exact small-portfolio selection within budgets and dependencies, with testable Python logic | [Demo](https://dietricheubank.github.io/demos/investment-optimizer/) · [Repository](https://github.com/dietricheubank/it-investment-optimizer) |
 | **Modern Workplace Toolkit** | Endpoint lifecycle evidence checks from request through secure retirement | [Repository](https://github.com/dietricheubank/modern-workplace-toolkit) |
-| **GX10 Experiment** | Multi-node local AI inference, architecture, and operational lessons | [Case study](https://github.com/dietricheubank/GX10Experiment) |
+| **GX10 Experiment** | Multi-node local AI inference, architecture, and operational lessons | [Case study](https://dietricheubank.github.io/case-studies/forge.html) · [Repository](https://github.com/dietricheubank/GX10Experiment) |
 
 See how these projects fit together in the [portfolio map](docs/portfolio-map.md).
 
