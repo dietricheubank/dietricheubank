@@ -1,44 +1,42 @@
 # Dietrich Eubank
 
-I direct Modern Work Services at St. Jude Children’s Research Hospital. My teams manage the PCs clinicians use, the platforms that provision Windows and Apple devices, and two distinct service areas: enterprise voice and workplace collaboration/AV. Previously, I directed IT portfolio management at The Ohio State University.
+I run the technology people use every day at a research hospital, and I build small, tested tools that make the decisions behind that work visible.
 
-[Portfolio](https://dietricheubank.github.io/) · [LinkedIn](https://www.linkedin.com/in/dietrich-eubank-83043810/) · [Open-source projects](https://dietricheubank.github.io/projects/)
+Director, Modern Work Services at St. Jude Children’s Research Hospital. Previously IT portfolio director at The Ohio State University.
 
-## Engineering work I lead at St. Jude
+**Start here**
 
-- **Clinical workstations.** I lead the move to full Windows PCs for clinical workflows. Clinic stations and care stations have different requirements. A rollout decision depends on whether the configuration works for the people using it and whether support can take ownership.
-- **Endpoint platforms.** My scope includes Windows provisioning with Autopilot, device management with Intune and Configuration Manager, and Apple enrollment and management with Apple Business Manager and Jamf. One recurring question is whether device records in ServiceNow reflect what is actually deployed.
-- **Voice services and Teams Calling.** Our telecom team manages enterprise calling, including the migration of staff phone numbers to Teams Phone. The work includes number assignment, call validation, and the handoff to support.
-- **Collaboration and audiovisual (AV) services.** A separate team supports the platforms and room technology people use to meet and work together. For a hybrid meeting, that means people in the room and online can hear each other, see shared content, and participate.
+- **[Case studies](https://dietricheubank.github.io/case-studies/)**: clinical PC modernization, moving enterprise voice to Teams, Linux as a managed end-user OS, and a local AI build.
+- **[Forge](https://dietricheubank.github.io/case-studies/forge.html)**: one 235-billion-parameter model running across two NVIDIA GX10 systems, operated like an appliance. Decisions, problem records and a tested health check are in [GX10Experiment](https://github.com/dietricheubank/GX10Experiment).
+- **[IT Investment Optimizer](https://dietricheubank.github.io/demos/investment-optimizer/)**: pick the best set of projects within a budget and their dependencies, with [tested Python](https://github.com/dietricheubank/it-investment-optimizer) behind the demo.
 
-## Explore the engineering
+[Portfolio](https://dietricheubank.github.io/) · [LinkedIn](https://www.linkedin.com/in/dietrich-eubank-83043810/)
 
-The public projects below use fictional scenarios. In the [Modern Workplace Toolkit](https://github.com/dietricheubank/modern-workplace-toolkit), you can trace one endpoint decision from [Python policy logic](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/policies.py) to [tests](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/tests/test_policies.py). A missing patch record and a recorded failure produce distinct results.
+## What my teams run at St. Jude
 
-## Interactive projects and case studies
+- **Clinical workstations:** moving clinical workflows to full Windows PCs, released only when the configuration works for the people using it and support can own it.
+- **Endpoint platforms:** Windows provisioning with Autopilot, management with Intune and Configuration Manager, Apple devices with Apple Business Manager and Jamf, and keeping ServiceNow device records true to what is deployed.
+- **Voice:** enterprise calling, including moving staff phone numbers to Teams Phone.
+- **Collaboration and AV:** the platforms and rooms people meet in, so everyone in the room and online can hear, see and take part.
 
-| Project | What you can explore |
-| --- | --- |
-| [Technology Leadership Lab](https://dietricheubank.github.io/lab/) | Plan a fictional clinical endpoint rollout or Teams Phone migration. See how readiness, staffing capacity, and support acceptance shape when a wave can proceed. |
-| [Project Priority Studio 2.0](https://dietricheubank.github.io/tools/priority-scoring/v2.html) | Compare proposed investments, weigh benefits against effort, and build a shortlist within capacity and dependency constraints. |
-| [Forge engineering case study](https://dietricheubank.github.io/case-studies/forge.html) | Explore the architecture and reliability tradeoffs of running local AI inference across two nodes. |
+## Projects
 
-## Featured projects
+All public projects use fictional or synthetic data.
 
-| Project | What it demonstrates | Explore |
+| Project | What it shows | Links |
 |:---|:---|:---|
-| **PMO First Principles** | Ten-lesson practical project management course, knowledge checks, worksheets, and an eight-domain self-assessment | [Course](https://dietricheubank.github.io/pmo-first-principles/) · [Workflow](https://github.com/dietricheubank/pmo-first-principles/blob/main/docs/first-principles-workflow.md) · [Source](https://github.com/dietricheubank/pmo-first-principles) |
-| **Technology Scorecard** | Direction-aware KPI measures and documented, synthetic executive reporting examples | [Demo](https://dietricheubank.github.io/demos/technology-scorecard/) · [Repository](https://github.com/dietricheubank/Technology-Scorecard) |
-| **IT Investment Optimizer** | Exact small-portfolio selection within budgets and dependencies, with testable Python logic | [Demo](https://dietricheubank.github.io/demos/investment-optimizer/) · [Repository](https://github.com/dietricheubank/it-investment-optimizer) |
-| **Modern Workplace Toolkit** | Endpoint lifecycle evidence checks from request through secure retirement | [Repository](https://github.com/dietricheubank/modern-workplace-toolkit) |
-| **GX10 Experiment** | Multi-node local AI inference, architecture, and operational lessons | [Case study](https://dietricheubank.github.io/case-studies/forge.html) · [Repository](https://github.com/dietricheubank/GX10Experiment) |
+| **Forge (GX10 Experiment)** | Two-node local AI inference, the decisions that made it reliable, and every failure written down | [Case study](https://dietricheubank.github.io/case-studies/forge.html) · [Repo](https://github.com/dietricheubank/GX10Experiment) |
+| **Modern Workplace Toolkit** | Endpoint lifecycle evidence checks, from request to secure retirement. Trace one decision from [policy code](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/policies.py) to its [tests](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/tests/test_policies.py). | [Repo](https://github.com/dietricheubank/modern-workplace-toolkit) |
+| **IT Investment Optimizer** | Exact portfolio selection within budgets and dependencies | [Demo](https://dietricheubank.github.io/demos/investment-optimizer/) · [Repo](https://github.com/dietricheubank/it-investment-optimizer) |
+| **Technology Scorecard** | KPIs that know whether higher is better, rolled up for executive reporting | [Demo](https://dietricheubank.github.io/demos/technology-scorecard/) · [Repo](https://github.com/dietricheubank/Technology-Scorecard) |
+| **PMO First Principles** | A ten-lesson project management course with knowledge checks and an eight-domain self-assessment | [Course](https://dietricheubank.github.io/pmo-first-principles/) · [Repo](https://github.com/dietricheubank/pmo-first-principles) |
+| **Technology Leadership Lab** | Plan a clinical endpoint rollout or a Teams Phone migration and see how readiness and support capacity decide each wave | [Try it](https://dietricheubank.github.io/lab/) |
+| **Project Priority Studio** | Weigh benefit against effort and build a shortlist within capacity | [Try it](https://dietricheubank.github.io/tools/priority-scoring/v2.html) |
 
-See how these projects fit together in the [portfolio map](docs/portfolio-map.md).
+How they fit together: [portfolio map](docs/portfolio-map.md). Also on the site: an [AI operations approval demo](https://dietricheubank.github.io/demos/ai-ops/), an [IT leadership playbook](https://dietricheubank.github.io/leadership/) and short [field notes](https://dietricheubank.github.io/insights/).
 
-## More to explore
+## How I build with Claude
 
-- **[AI Operations Approval Demo](https://dietricheubank.github.io/demos/ai-ops/)** — a **synthetic** incident, explicit human approval, and simulated remediation; no live operational connection.
-- **[IT Leadership Playbook](https://dietricheubank.github.io/leadership/)** — editable templates for PMO work, operational scorecards, RACI, architecture decisions, and 90-day planning.
-- **[Technology Insights](https://dietricheubank.github.io/insights/)** — short field notes about governance, observability, and operating reviews.
+I write the requirements, make the design calls and decide what ships. Claude (Anthropic's AI) works as my pair: it drafts much of the code, tests and documentation to those requirements, and each project repository runs its tests on every change. Each project's README says how it was built.
 
-<sub>Personal projects and perspectives.</sub>
+<sub>Personal projects and perspectives, not those of my employer.</sub>
