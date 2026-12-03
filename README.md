@@ -1,42 +1,27 @@
 # Dietrich Eubank
 
-I run the technology people use every day at a research hospital, and I build small, tested tools that make the decisions behind that work visible.
+I lead Modern Work Services at St. Jude Children’s Research Hospital. My teams run the workstations clinicians use, the phones staff answer, and the rooms where people meet. Previously, I led IT portfolio management at The Ohio State University.
 
-Director, Modern Work Services at St. Jude Children’s Research Hospital. Previously IT portfolio director at The Ohio State University.
+[Portfolio](https://dietricheubank.github.io/) · [Case studies](https://dietricheubank.github.io/case-studies/) · [LinkedIn](https://www.linkedin.com/in/dietrich-eubank-83043810/)
 
-**Start here**
+## Which projects would you fund?
 
-- **[Case studies](https://dietricheubank.github.io/case-studies/)**: clinical PC modernization, moving enterprise voice to Teams, Linux as a managed end-user OS, and a local AI build.
-- **[Forge](https://dietricheubank.github.io/case-studies/forge.html)**: one 235-billion-parameter model running across two ASUS GX10 (NVIDIA GB10) systems, run like an appliance. Decisions, problem records and a tested health check are in [GX10Experiment](https://github.com/dietricheubank/GX10Experiment).
-- **[IT Investment Optimizer](https://dietricheubank.github.io/demos/investment-optimizer/)**: pick the best set of projects within a budget and their dependencies, with [tested Python](https://github.com/dietricheubank/it-investment-optimizer) behind the demo.
+[![Investment Optimizer demo showing four fictional projects and a selection that fits the budget](https://raw.githubusercontent.com/dietricheubank/it-investment-optimizer/main/docs/images/demo.png)](https://dietricheubank.github.io/demos/investment-optimizer/)
 
-[Portfolio](https://dietricheubank.github.io/) · [LinkedIn](https://www.linkedin.com/in/dietrich-eubank-83043810/)
+Try changing the budget. The **IT Investment Optimizer** checks project dependencies and finds the combination that delivers the most value. [Run the demo](https://dietricheubank.github.io/demos/investment-optimizer/) · [Explore the code](https://github.com/dietricheubank/it-investment-optimizer)
 
-## What my teams run at St. Jude
+## More of my work
 
-- **Clinical workstations:** moving clinical workflows to full Windows PCs, released only when the configuration works for the people using it and support can own it.
-- **Endpoint platforms:** Windows provisioning with Autopilot, management with Intune and Configuration Manager, Apple devices with Apple Business Manager and Jamf, and keeping ServiceNow device records true to what is deployed.
-- **Voice:** enterprise calling, including moving staff phone numbers to Teams Phone.
-- **Collaboration and AV:** the platforms and rooms people meet in, so everyone in the room and online can hear, see and take part.
+| Project | What you can explore |
+| --- | --- |
+| [Technology Leadership Lab](https://dietricheubank.github.io/lab/) | Plan a clinical workstation rollout or Teams Phone migration. See how support capacity changes the next wave. |
+| [Forge](https://dietricheubank.github.io/case-studies/forge.html) | Follow the decisions, failures, and health checks behind a two-node local AI system. |
+| [Technology Scorecard](https://dietricheubank.github.io/demos/technology-scorecard/) | Read three service measures and decide which one needs leadership attention. |
 
-## Projects
+[Endpoint lifecycle toolkit](https://github.com/dietricheubank/modern-workplace-toolkit) · [PMO course](https://dietricheubank.github.io/pmo-first-principles/) · [Portfolio map](docs/portfolio-map.md)
 
-All public projects use fictional or synthetic data.
+### How I work with AI
 
-| Project | What it shows | Links |
-|:---|:---|:---|
-| **Forge (GX10 Experiment)** | Two-node local AI inference, the decisions behind it, and every failure written down | [Case study](https://dietricheubank.github.io/case-studies/forge.html) · [Repo](https://github.com/dietricheubank/GX10Experiment) |
-| **Modern Workplace Toolkit** | Endpoint lifecycle evidence checks, from request to secure retirement. Trace one decision from [policy code](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/policies.py) to its [tests](https://github.com/dietricheubank/modern-workplace-toolkit/blob/main/tests/test_policies.py). | [Repo](https://github.com/dietricheubank/modern-workplace-toolkit) |
-| **IT Investment Optimizer** | Exact portfolio selection within budgets and dependencies | [Demo](https://dietricheubank.github.io/demos/investment-optimizer/) · [Repo](https://github.com/dietricheubank/it-investment-optimizer) |
-| **Technology Scorecard** | KPIs that know whether higher is better, rolled up for executive reporting | [Demo](https://dietricheubank.github.io/demos/technology-scorecard/) · [Repo](https://github.com/dietricheubank/Technology-Scorecard) |
-| **PMO First Principles** | A ten-lesson project management course with knowledge checks and an eight-domain self-assessment | [Course](https://dietricheubank.github.io/pmo-first-principles/) · [Repo](https://github.com/dietricheubank/pmo-first-principles) |
-| **Technology Leadership Lab** | Plan a clinical endpoint rollout or a Teams Phone migration and see how readiness and support capacity decide each wave | [Try it](https://dietricheubank.github.io/lab/) |
-| **Project Priority Studio** | Weigh benefit against effort and build a shortlist within capacity | [Try it](https://dietricheubank.github.io/tools/priority-scoring/v2.html) |
+I build with local models and cloud AI services, including Claude, ChatGPT, and Gemini. I set the requirements, use AI to draft and test ideas, and decide what ships.
 
-How they fit together: [portfolio map](docs/portfolio-map.md). Also on the site: an [AI operations approval demo](https://dietricheubank.github.io/demos/ai-ops/), an [IT leadership playbook](https://dietricheubank.github.io/leadership/) and short [field notes](https://dietricheubank.github.io/insights/).
-
-## How I build with Claude
-
-I write the requirements, make the design calls and decide what ships. Claude (Anthropic's AI) works as my pair: it drafts much of the code, tests and documentation to those requirements, and each project repository runs its tests on every change. Each project's README says how it was built.
-
-<sub>Personal projects and perspectives, not those of my employer.</sub>
+<sub>Personal projects and perspectives. Public demos use fictional data.</sub>
