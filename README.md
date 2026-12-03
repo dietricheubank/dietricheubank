@@ -4,21 +4,33 @@ I lead Modern Work Services at St. Jude Children’s Research Hospital. My teams
 
 [Portfolio](https://dietricheubank.github.io/) · [Case studies](https://dietricheubank.github.io/case-studies/) · [LinkedIn](https://www.linkedin.com/in/dietrich-eubank-83043810/)
 
-## Which projects would you fund?
+## When is a clinical workstation rollout ready?
 
-[![Investment Optimizer demo showing four fictional projects and a selection that fits the budget](https://raw.githubusercontent.com/dietricheubank/it-investment-optimizer/main/docs/images/demo.png)](https://dietricheubank.github.io/demos/investment-optimizer/)
+A deployment team can install PCs faster than a care team can validate its workflows. In this fictional scenario, change the pilot size, staffing, and readiness checks to see what happens to the rollout plan.
 
-Try changing the budget. The **IT Investment Optimizer** checks project dependencies and finds the combination that delivers the most value. [Run the demo](https://dietricheubank.github.io/demos/investment-optimizer/) · [Explore the code](https://github.com/dietricheubank/it-investment-optimizer)
+[Try the clinical rollout simulator](https://dietricheubank.github.io/lab/clinical-endpoints/) · [View the executive dashboard](https://dietricheubank.github.io/lab/clinical-dashboard/) · [Read the case study](https://dietricheubank.github.io/case-studies/clinical-pc-modernization.html)
 
-## More of my work
+## Two more decisions you can try
 
-| Project | What you can explore |
+| Teams Phone cutover | AI incident response |
 | --- | --- |
-| [Technology Leadership Lab](https://dietricheubank.github.io/lab/) | Plan a clinical workstation rollout or Teams Phone migration. See how support capacity changes the next wave. |
-| [Forge](https://dietricheubank.github.io/case-studies/forge.html) | Follow the decisions, failures, and health checks behind a two-node local AI system. |
-| [Technology Scorecard](https://dietricheubank.github.io/demos/technology-scorecard/) | Read three service measures and decide which one needs leadership attention. |
+| The numbers are ready, but calling tests are incomplete. Change the inputs and see whether the next wave can proceed. | A gateway returns intermittent errors. Inspect the proposed response, then approve or reject the simulated action. |
+| [Plan a cutover](https://dietricheubank.github.io/lab/uc-migration/) · [Case study](https://dietricheubank.github.io/case-studies/teams-calling.html) | [Try the approval workflow](https://dietricheubank.github.io/demos/ai-ops/) · [Explore Forge, my local AI project](https://dietricheubank.github.io/case-studies/forge.html) |
 
-[Endpoint lifecycle toolkit](https://github.com/dietricheubank/modern-workplace-toolkit) · [PMO course](https://dietricheubank.github.io/pmo-first-principles/) · [Portfolio map](docs/portfolio-map.md)
+## How I use service measures
+
+[![Technology Scorecard preview with one service measure on target and two at risk](https://raw.githubusercontent.com/dietricheubank/Technology-Scorecard/main/docs/images/demo.png)](https://dietricheubank.github.io/demos/technology-scorecard/)
+
+[Explore the scorecard](https://dietricheubank.github.io/demos/technology-scorecard/) · [See a worked investment decision](https://github.com/dietricheubank/Technology-Scorecard#worked-example-choosing-the-next-investment)
+
+<details>
+<summary>More tools and teaching material</summary>
+
+- [IT Investment Optimizer](https://dietricheubank.github.io/demos/investment-optimizer/) — choose a portfolio within a budget and project dependencies.
+- [Endpoint lifecycle toolkit](https://github.com/dietricheubank/modern-workplace-toolkit) — check the evidence needed to move a device through its lifecycle.
+- [PMO First Principles](https://dietricheubank.github.io/pmo-first-principles/) — a ten-lesson project management course.
+
+</details>
 
 ### How I work with AI
 
