@@ -26,6 +26,7 @@ A deployment team can install PCs faster than a care team can validate its workf
 <details>
 <summary>More tools and teaching material</summary>
 
+- [Project Priority Studio 2.0](https://dietricheubank.github.io/tools/priority-scoring/v2.html) — compare weighted priorities and build a capacity-constrained shortlist that respects dependencies.
 - [IT Investment Optimizer](https://dietricheubank.github.io/demos/investment-optimizer/) — choose a portfolio within a budget and project dependencies.
 - [Endpoint lifecycle toolkit](https://github.com/dietricheubank/modern-workplace-toolkit) — check the evidence needed to move a device through its lifecycle.
 - [PMO First Principles](https://dietricheubank.github.io/pmo-first-principles/) — a ten-lesson project management course.
