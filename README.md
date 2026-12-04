@@ -1,6 +1,6 @@
 # Dietrich Eubank
 
-I lead Modern Work Services at St. Jude Children’s Research Hospital. My teams run the workstations clinicians use, the phones staff answer, and the rooms where people meet. Previously, I led IT portfolio management at The Ohio State University.
+I lead Modern Work Services at St. Jude Children’s Research Hospital. My teams run the workstations clinicians use, the phones staff answer, and the rooms where people meet. 
 
 [Portfolio](https://dietricheubank.github.io/) · [Case studies](https://dietricheubank.github.io/case-studies/) · [LinkedIn](https://www.linkedin.com/in/dietrich-eubank-83043810/)
 
